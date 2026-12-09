@@ -2,6 +2,7 @@
 
 Agenda inteligente para barberías y salones de belleza: un SaaS multi-inquilino en Java con reservas en línea, pagos con Stripe y un asistente con IA. Cada salón configura su horario, servicios y equipo; sus clientes reservan solo en horarios realmente libres y un chatbot responde precios y horarios.
 
+URL Pública: https://ds-java-ia-backend-tallermd4y5-jxnv.onrender.com
 
 ## Stack
 
